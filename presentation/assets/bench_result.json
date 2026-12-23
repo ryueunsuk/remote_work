@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Fall 단독",
+    "avg_ms": 7.82,
+    "fps": 127.9,
+    "fall_frames": 399,
+    "frames": 399
+  },
+  {
+    "name": "이중 모델",
+    "avg_ms": 15.73,
+    "fps": 63.6,
+    "fall_frames": 119,
+    "frames": 399
+  },
+  {
+    "name": "이중+Pose+Track",
+    "avg_ms": 30.46,
+    "fps": 32.8,
+    "fall_frames": 220,
+    "frames": 399
+  },
+  {
+    "name": "V16 전체",
+    "avg_ms": 31.62,
+    "fps": 31.6,
+    "fall_frames": 203,
+    "frames": 399
+  }
+]
